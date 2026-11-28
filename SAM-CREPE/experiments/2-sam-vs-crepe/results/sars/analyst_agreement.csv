@@ -1,0 +1,34 @@
+category,selection,analyst_a,analyst_b,start_diff_ms,end_diff_ms,dur_a_s,dur_b_s,overlap_s,mean_freq_diff_hz,frac_within_350hz,b_covers_a,a_covers_b
+Broadband Click Trace,11,alex,andrew,5,5,0.624,0.624,0.619,130,0.96,0.97,0.98
+Broadband Click Trace,25,alex,andrew,5,-529,0.859,0.325,0.325,311,0.88,0.36,0.91
+Broadband Click Trace,26,alex,andrew,8,-2,1.376,1.366,1.366,310,0.74,0.86,0.84
+Broadband Click Trace,42,alex,andrew,1,11,0.608,0.618,0.607,67,1.0,1.0,0.99
+Broadband Click Trace,44,alex,andrew,0,0,0.869,0.869,0.869,115,0.91,0.99,0.98
+Broadband Click Trace,68,alex,jackie,26,21,0.533,0.528,0.507,97,0.99,0.95,0.97
+Broadband Click Trace,82,alex,jackie,0,192,0.811,1.003,0.811,103,0.97,0.98,0.81
+Complete Trace,5,alex,andrew,0,0,0.293,0.293,0.293,115,1.0,1.0,1.0
+Complete Trace,6,alex,andrew,-5,6,0.331,0.342,0.331,166,0.91,0.96,0.93
+Complete Trace,7,alex,andrew,-7,3,0.32,0.33,0.32,199,0.82,0.92,0.91
+Complete Trace,8,alex,andrew,2,29,0.255,0.282,0.253,114,0.96,0.96,0.88
+Complete Trace,9,alex,andrew,4,10,0.33,0.336,0.326,227,0.8,0.89,0.91
+Complete Trace,10,alex,andrew,2,-4,0.358,0.352,0.352,186,0.92,0.92,0.94
+Complete Trace,12,alex,andrew,-1,-6,0.304,0.299,0.298,106,0.98,0.98,0.98
+Complete Trace,17,alex,andrew,-7,367,0.362,0.736,0.362,253,0.74,0.88,0.39
+Complete Trace,19,alex,andrew,0,11,0.245,0.256,0.245,130,0.9,1.0,0.98
+Complete Trace,32,alex,andrew,6,5,0.331,0.33,0.325,244,0.88,0.9,0.94
+Complete Trace,53,alex,andrew,-4,1,0.32,0.325,0.32,146,0.92,0.98,0.97
+Contour Fragmentation,1,alex,andrew,-11,-11,0.208,0.208,0.197,131,0.9,0.9,0.95
+Contour Fragmentation,2,alex,andrew,-10,-1,0.267,0.276,0.266,166,0.83,0.94,0.95
+Contour Fragmentation,37,alex,andrew,-20,7,0.544,0.571,0.544,86,0.96,0.98,0.93
+Cut-off Trace,15,alex,andrew,-3,23,0.198,0.224,0.198,178,0.93,0.97,0.89
+Cut-off Trace,17,alex,andrew,-7,367,0.362,0.736,0.362,253,0.74,0.88,0.39
+Cut-off Trace,51,alex,andrew,-5,-10,1.306,1.301,1.296,147,0.89,0.94,0.95
+Cut-off Trace,56,alex,jackie,-11,5,0.272,0.288,0.272,210,0.95,0.96,0.9
+Cut-off Trace,63,alex,jackie,0,5,0.267,0.272,0.267,99,1.0,1.0,0.98
+Harmonic Pickup,5,alex,andrew,0,0,0.293,0.293,0.293,115,1.0,1.0,1.0
+Harmonic Pickup,23,alex,andrew,16,-630,1.014,0.368,0.368,203,0.8,0.35,0.91
+Harmonic Pickup,65,alex,jackie,5,0,0.324,0.319,0.319,146,0.95,1.0,1.0
+Random Point Placement,13,alex,andrew,0,21,0.315,0.336,0.315,115,0.95,0.97,0.94
+Vague Beginnings and Ends,16,alex,andrew,-1,5,0.288,0.294,0.288,92,1.0,1.0,1.0
+Vague Beginnings and Ends,28,alex,andrew,11,22,0.336,0.347,0.325,270,0.8,0.88,0.84
+Vague Beginnings and Ends,74,alex,jackie,-6,-6,0.091,0.091,0.085,266,0.88,1.0,0.95
