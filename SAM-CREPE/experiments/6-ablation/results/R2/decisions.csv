@@ -1,0 +1,656 @@
+stem,step,fragment,decision,detail,flat
+T08_1_sel_001,clean,2,removed: harmonic,2x fragment 1: frequency ratio 2.00 over 106 ms of overlap,False
+T08_1_sel_001,clean,3,removed: harmonic,3x fragment 1: frequency ratio 2.98 over 106 ms of overlap,False
+T08_1_sel_001,clean,4,removed: harmonic,3x fragment 1: frequency ratio 3.01 over 54 ms of overlap,False
+T08_1_sel_001,clean,5,removed: harmonic,2x fragment 6: frequency ratio 2.00 over 64 ms of overlap,False
+T08_1_sel_001,clean,8,removed: harmonic,2x fragment 6: frequency ratio 2.13 over 28 ms of overlap,False
+T08_1_sel_001,clean,9,removed: harmonic,3x fragment 7: frequency ratio 3.03 over 56 ms of overlap,False
+T08_1_sel_001,clean,10,removed: harmonic,3x fragment 11: frequency ratio 2.98 over 50 ms of overlap,False
+T08_1_sel_001,clean,12,removed: harmonic,2x fragment 11: frequency ratio 2.00 over 74 ms of overlap,False
+T08_1_sel_001,clean,13,removed: harmonic,2x fragment 11: frequency ratio 2.00 over 64 ms of overlap,False
+T08_1_sel_001,clean,14,removed: harmonic,2x fragment 11: frequency ratio 1.99 over 158 ms of overlap,False
+T08_1_sel_001,clean,15,removed: harmonic,2x fragment 11: frequency ratio 2.00 over 114 ms of overlap,False
+T08_1_sel_001,clean,16,removed: harmonic,3x fragment 11: frequency ratio 3.01 over 72 ms of overlap,False
+T08_1_sel_001,clean,17,removed: harmonic,3x fragment 20: frequency ratio 3.00 over 66 ms of overlap,False
+T08_1_sel_001,clean,18,removed: harmonic,4x fragment 20: frequency ratio 3.99 over 78 ms of overlap,False
+T08_1_sel_001,clean,19,removed: harmonic,4x fragment 20: frequency ratio 4.02 over 68 ms of overlap,False
+T08_1_sel_001,clean,22,removed: harmonic,2x fragment 20: frequency ratio 2.02 over 98 ms of overlap,False
+T08_1_sel_001,clean,23,removed: harmonic,2x fragment 21: frequency ratio 1.98 over 52 ms of overlap,False
+T08_1_sel_001,clean,24,removed: harmonic,2x fragment 20: frequency ratio 1.96 over 66 ms of overlap,False
+T08_1_sel_001,clean,25,removed: harmonic,3x fragment 20: frequency ratio 2.98 over 32 ms of overlap,False
+T08_1_sel_002,clean,0,removed: harmonic,2x fragment 1: frequency ratio 2.05 over 60 ms of overlap,False
+T08_1_sel_002,clean,3,removed: harmonic,2x fragment 1: frequency ratio 2.08 over 26 ms of overlap,False
+T08_1_sel_002,clean,4,removed: harmonic,3x fragment 2: frequency ratio 3.01 over 60 ms of overlap,False
+T08_1_sel_002,clean,5,removed: harmonic,3x fragment 2: frequency ratio 3.01 over 50 ms of overlap,False
+T08_1_sel_002,clean,9,removed: harmonic,2x fragment 7: frequency ratio 2.01 over 112 ms of overlap,False
+T08_1_sel_002,clean,11,removed: harmonic,2x fragment 10: frequency ratio 2.02 over 108 ms of overlap,False
+T08_1_sel_002,clean,12,removed: harmonic,2x fragment 10: frequency ratio 1.99 over 164 ms of overlap,False
+T08_1_sel_002,clean,13,removed: harmonic,2x fragment 10: frequency ratio 2.01 over 76 ms of overlap,False
+T08_1_sel_002,clean,14,removed: harmonic,2x fragment 10: frequency ratio 2.00 over 86 ms of overlap,False
+T08_1_sel_002,clean,15,removed: harmonic,2x fragment 10: frequency ratio 1.98 over 30 ms of overlap,False
+T08_1_sel_002,clean,16,removed: harmonic,2x fragment 10: frequency ratio 1.99 over 28 ms of overlap,False
+T08_1_sel_002,clean,17,removed: harmonic,3x fragment 10: frequency ratio 3.03 over 62 ms of overlap,False
+T08_1_sel_002,clean,18,removed: harmonic,4x fragment 20: frequency ratio 4.02 over 62 ms of overlap,False
+T08_1_sel_002,clean,19,removed: harmonic,3x fragment 20: frequency ratio 3.02 over 62 ms of overlap,False
+T08_1_sel_002,clean,21,removed: harmonic,2x fragment 20: frequency ratio 2.00 over 174 ms of overlap,False
+T08_1_sel_002,clean,22,removed: harmonic,2x fragment 20: frequency ratio 1.99 over 164 ms of overlap,False
+T08_1_sel_002,clean,23,removed: harmonic,2x fragment 20: frequency ratio 1.97 over 56 ms of overlap,False
+T08_1_sel_005,clean,2,removed: harmonic,4x fragment 4: frequency ratio 4.04 over 52 ms of overlap,False
+T08_1_sel_005,clean,3,removed: harmonic,3x fragment 4: frequency ratio 2.99 over 74 ms of overlap,False
+T08_1_sel_005,clean,6,removed: harmonic,2x fragment 4: frequency ratio 2.00 over 314 ms of overlap,False
+T08_1_sel_005,clean,7,removed: harmonic,3x fragment 4: frequency ratio 3.01 over 188 ms of overlap,False
+T08_1_sel_005,clean,8,removed: harmonic,5x fragment 9: frequency ratio 5.04 over 76 ms of overlap,False
+T08_1_sel_005,clean,10,removed: harmonic,2x fragment 9: frequency ratio 2.00 over 102 ms of overlap,False
+T08_1_sel_005,clean,11,removed: harmonic,2x fragment 9: frequency ratio 2.03 over 80 ms of overlap,False
+T08_1_sel_005,clean,12,removed: harmonic,2x fragment 9: frequency ratio 2.00 over 216 ms of overlap,False
+T08_1_sel_006,clean,3,removed: harmonic,3x fragment 4: frequency ratio 2.98 over 98 ms of overlap,False
+T08_1_sel_006,clean,6,removed: harmonic,2x fragment 4: frequency ratio 1.98 over 166 ms of overlap,False
+T08_1_sel_006,clean,7,removed: harmonic,2x fragment 4: frequency ratio 2.01 over 56 ms of overlap,False
+T08_1_sel_006,clean,8,removed: harmonic,2x fragment 4: frequency ratio 1.99 over 26 ms of overlap,False
+T08_1_sel_006,clean,9,removed: harmonic,2x fragment 4: frequency ratio 1.98 over 64 ms of overlap,False
+T08_1_sel_006,clean,10,removed: harmonic,3x fragment 4: frequency ratio 3.07 over 108 ms of overlap,False
+T08_1_sel_006,clean,11,removed: harmonic,3x fragment 4: frequency ratio 2.96 over 64 ms of overlap,False
+T08_1_sel_006,clean,13,removed: harmonic,2x fragment 12: frequency ratio 1.98 over 184 ms of overlap,False
+T08_1_sel_006,clean,14,removed: harmonic,2x fragment 12: frequency ratio 2.00 over 152 ms of overlap,False
+T08_1_sel_006,clean,15,removed: harmonic,2x fragment 12: frequency ratio 2.00 over 50 ms of overlap,False
+T08_1_sel_006,clean,17,removed: harmonic,2x fragment 16: frequency ratio 1.96 over 64 ms of overlap,False
+T08_1_sel_007,clean,0,removed: harmonic,3x fragment 1: frequency ratio 2.94 over 52 ms of overlap,False
+T08_1_sel_007,clean,2,removed: harmonic,2x fragment 1: frequency ratio 1.95 over 104 ms of overlap,False
+T08_1_sel_007,clean,3,removed: harmonic,2x fragment 1: frequency ratio 2.01 over 56 ms of overlap,False
+T08_1_sel_007,clean,4,removed: harmonic,2x fragment 1: frequency ratio 2.00 over 182 ms of overlap,False
+T08_1_sel_007,clean,5,removed: harmonic,2x fragment 1: frequency ratio 2.00 over 52 ms of overlap,False
+T08_1_sel_007,clean,6,removed: harmonic,3x fragment 1: frequency ratio 3.00 over 70 ms of overlap,False
+T08_1_sel_007,clean,7,removed: harmonic,3x fragment 1: frequency ratio 2.99 over 52 ms of overlap,False
+T08_1_sel_007,clean,8,removed: harmonic,3x fragment 1: frequency ratio 3.01 over 78 ms of overlap,False
+T08_1_sel_007,clean,10,removed: harmonic,4x fragment 11: frequency ratio 4.02 over 84 ms of overlap,False
+T08_1_sel_007,clean,12,removed: harmonic,2x fragment 11: frequency ratio 2.02 over 100 ms of overlap,False
+T08_1_sel_007,clean,13,removed: harmonic,2x fragment 11: frequency ratio 2.00 over 178 ms of overlap,False
+T08_1_sel_007,clean,14,removed: harmonic,2x fragment 11: frequency ratio 2.00 over 60 ms of overlap,False
+T08_1_sel_007,clean,15,removed: harmonic,2x fragment 11: frequency ratio 2.02 over 72 ms of overlap,False
+T08_1_sel_007,clean,16,removed: harmonic,3x fragment 11: frequency ratio 3.01 over 158 ms of overlap,False
+T08_1_sel_007,clean,17,removed: harmonic,3x fragment 11: frequency ratio 2.98 over 142 ms of overlap,False
+T08_1_sel_007,clean,18,removed: harmonic,3x fragment 11: frequency ratio 3.00 over 74 ms of overlap,False
+T08_1_sel_007,clean,22,removed: harmonic,3x fragment 20: frequency ratio 2.98 over 80 ms of overlap,False
+T08_1_sel_007,clean,23,removed: harmonic,2x fragment 20: frequency ratio 2.03 over 98 ms of overlap,False
+T08_1_sel_007,clean,24,removed: harmonic,2x fragment 21: frequency ratio 2.00 over 164 ms of overlap,False
+T08_1_sel_007,clean,25,removed: harmonic,2x fragment 20: frequency ratio 2.00 over 36 ms of overlap,False
+T08_1_sel_007,clean,27,removed: harmonic,3x fragment 26: frequency ratio 3.00 over 86 ms of overlap,False
+T08_1_sel_008,clean,0,removed: harmonic,3x fragment 1: frequency ratio 3.00 over 102 ms of overlap,False
+T08_1_sel_008,clean,2,removed: harmonic,2x fragment 1: frequency ratio 2.02 over 124 ms of overlap,False
+T08_1_sel_008,clean,3,removed: harmonic,2x fragment 1: frequency ratio 2.01 over 70 ms of overlap,False
+T08_1_sel_008,clean,4,removed: harmonic,2x fragment 1: frequency ratio 2.00 over 186 ms of overlap,False
+T08_1_sel_008,clean,5,removed: harmonic,2x fragment 1: frequency ratio 1.99 over 58 ms of overlap,False
+T08_1_sel_008,clean,6,removed: harmonic,3x fragment 1: frequency ratio 2.98 over 54 ms of overlap,False
+T08_1_sel_008,clean,7,removed: harmonic,3x fragment 1: frequency ratio 3.00 over 118 ms of overlap,False
+T08_1_sel_008,clean,8,removed: harmonic,3x fragment 1: frequency ratio 3.00 over 72 ms of overlap,False
+T08_1_sel_008,clean,9,removed: harmonic,3x fragment 10: frequency ratio 3.02 over 78 ms of overlap,False
+T08_1_sel_008,clean,11,removed: harmonic,2x fragment 10: frequency ratio 2.02 over 158 ms of overlap,False
+T08_1_sel_008,clean,12,removed: harmonic,2x fragment 10: frequency ratio 2.00 over 192 ms of overlap,False
+T08_1_sel_008,clean,13,removed: harmonic,3x fragment 10: frequency ratio 2.98 over 178 ms of overlap,False
+T08_1_sel_008,clean,14,removed: harmonic,3x fragment 10: frequency ratio 3.00 over 92 ms of overlap,False
+T08_1_sel_008,clean,16,removed: harmonic,2x fragment 15: frequency ratio 2.01 over 128 ms of overlap,False
+T08_1_sel_008,clean,17,removed: harmonic,2x fragment 15: frequency ratio 2.00 over 182 ms of overlap,False
+T08_1_sel_008,clean,18,removed: harmonic,3x fragment 15: frequency ratio 3.01 over 80 ms of overlap,False
+T08_1_sel_008,clean,19,removed: harmonic,3x fragment 15: frequency ratio 3.01 over 90 ms of overlap,False
+T08_1_sel_008,clean,23,removed: harmonic,2x fragment 20: frequency ratio 2.02 over 98 ms of overlap,False
+T08_1_sel_008,clean,24,removed: harmonic,2x fragment 21: frequency ratio 2.00 over 136 ms of overlap,False
+T08_1_sel_008,clean,25,removed: harmonic,2x fragment 21: frequency ratio 1.98 over 82 ms of overlap,False
+T08_1_sel_008,clean,26,removed: harmonic,2x fragment 21: frequency ratio 2.04 over 66 ms of overlap,False
+T08_1_sel_008,clean,27,removed: harmonic,3x fragment 21: frequency ratio 3.02 over 100 ms of overlap,False
+T08_1_sel_008,clean,28,removed: lone harmonic,"no lower fragment, but a fundamental at 1/3 of its frequency at 100% of its moments",False
+T08_1_sel_008,clean,29,removed: lone harmonic,"no lower fragment, but a fundamental at 1/3 of its frequency at 89% of its moments",False
+T08_1_sel_009,clean,1,removed: harmonic,2x fragment 0: frequency ratio 2.01 over 134 ms of overlap,False
+T08_1_sel_009,clean,2,removed: harmonic,2x fragment 0: frequency ratio 2.00 over 66 ms of overlap,False
+T08_1_sel_009,clean,3,removed: harmonic,4x fragment 5: frequency ratio 3.70 over 70 ms of overlap,False
+T08_1_sel_009,clean,4,removed: harmonic,4x fragment 5: frequency ratio 4.01 over 54 ms of overlap,False
+T08_1_sel_009,clean,6,removed: harmonic,2x fragment 5: frequency ratio 1.96 over 78 ms of overlap,False
+T08_1_sel_009,clean,7,removed: harmonic,2x fragment 5: frequency ratio 1.99 over 184 ms of overlap,False
+T08_1_sel_009,clean,8,removed: harmonic,2x fragment 5: frequency ratio 1.94 over 68 ms of overlap,False
+T08_1_sel_009,clean,9,removed: harmonic,3x fragment 5: frequency ratio 3.00 over 118 ms of overlap,False
+T08_1_sel_009,clean,10,removed: harmonic,2x fragment 14: frequency ratio 1.98 over 138 ms of overlap,False
+T08_1_sel_009,clean,11,removed: harmonic,2x fragment 14: frequency ratio 2.00 over 170 ms of overlap,False
+T08_1_sel_009,clean,12,removed: harmonic,2x fragment 14: frequency ratio 2.02 over 60 ms of overlap,False
+T08_1_sel_009,clean,13,removed: harmonic,3x fragment 14: frequency ratio 3.01 over 94 ms of overlap,False
+T08_1_sel_009,clean,15,removed: harmonic,3x fragment 17: frequency ratio 3.00 over 78 ms of overlap,False
+T08_1_sel_009,clean,16,removed: harmonic,3x fragment 17: frequency ratio 3.05 over 60 ms of overlap,False
+T08_1_sel_009,clean,20,removed: harmonic,2x fragment 17: frequency ratio 2.00 over 100 ms of overlap,False
+T08_1_sel_009,clean,21,removed: harmonic,2x fragment 17: frequency ratio 2.01 over 76 ms of overlap,False
+T08_1_sel_009,clean,22,removed: harmonic,2x fragment 17: frequency ratio 2.03 over 76 ms of overlap,False
+T08_1_sel_009,clean,24,removed: harmonic,2x fragment 23: frequency ratio 2.00 over 124 ms of overlap,False
+T08_1_sel_010,clean,1,removed: harmonic,3x fragment 0: frequency ratio 2.93 over 90 ms of overlap,False
+T08_1_sel_010,clean,2,removed: harmonic,"2x fragment 0: frequency ratio 1.96 over 48 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_010,clean,3,removed: harmonic,2x fragment 0: frequency ratio 2.00 over 72 ms of overlap,False
+T08_1_sel_010,clean,4,removed: harmonic,2x fragment 0: frequency ratio 2.00 over 190 ms of overlap,False
+T08_1_sel_010,clean,5,removed: harmonic,2x fragment 0: frequency ratio 1.98 over 74 ms of overlap,False
+T08_1_sel_010,clean,7,removed: harmonic,2x fragment 6: frequency ratio 2.02 over 110 ms of overlap,False
+T08_1_sel_010,clean,8,removed: harmonic,2x fragment 6: frequency ratio 2.00 over 154 ms of overlap,False
+T08_1_sel_010,clean,9,removed: harmonic,2x fragment 6: frequency ratio 1.99 over 70 ms of overlap,False
+T08_1_sel_010,clean,10,removed: harmonic,2x fragment 6: frequency ratio 1.95 over 100 ms of overlap,False
+T08_1_sel_010,clean,11,removed: harmonic,3x fragment 6: frequency ratio 3.01 over 72 ms of overlap,False
+T08_1_sel_010,clean,12,removed: harmonic,3x fragment 14: frequency ratio 2.98 over 70 ms of overlap,False
+T08_1_sel_010,clean,13,removed: harmonic,3x fragment 14: frequency ratio 3.06 over 56 ms of overlap,False
+T08_1_sel_010,clean,15,removed: harmonic,2x fragment 14: frequency ratio 1.98 over 106 ms of overlap,False
+T08_1_sel_010,clean,16,removed: harmonic,2x fragment 14: frequency ratio 2.00 over 50 ms of overlap,False
+T08_1_sel_010,clean,17,removed: harmonic,2x fragment 14: frequency ratio 2.00 over 124 ms of overlap,False
+T08_1_sel_010,clean,18,removed: harmonic,2x fragment 14: frequency ratio 1.99 over 74 ms of overlap,False
+T08_1_sel_010,clean,20,removed: harmonic,2x fragment 19: frequency ratio 1.96 over 110 ms of overlap,False
+T08_1_sel_011,clean,0,removed: harmonic,"3x fragment 4: frequency ratio 3.02 over 86 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_011,clean,1,removed: harmonic,4x fragment 4: frequency ratio 4.04 over 126 ms of overlap,False
+T08_1_sel_011,clean,2,removed: harmonic,4x fragment 4: frequency ratio 4.00 over 94 ms of overlap,False
+T08_1_sel_011,clean,6,removed: harmonic,2x fragment 3: frequency ratio 2.09 over 34 ms of overlap,False
+T08_1_sel_011,clean,7,removed: harmonic,2x fragment 4: frequency ratio 2.00 over 232 ms of overlap,False
+T08_1_sel_011,clean,8,removed: harmonic,2x fragment 4: frequency ratio 2.01 over 66 ms of overlap,False
+T08_1_sel_011,clean,9,removed: harmonic,2x fragment 4: frequency ratio 2.03 over 58 ms of overlap,False
+T08_1_sel_011,clean,10,removed: harmonic,2x fragment 4: frequency ratio 2.00 over 58 ms of overlap,False
+T08_1_sel_011,clean,11,removed: harmonic,3x fragment 4: frequency ratio 3.03 over 106 ms of overlap,False
+T08_1_sel_011,clean,12,removed: harmonic,3x fragment 4: frequency ratio 2.98 over 104 ms of overlap,False
+T08_1_sel_011,clean,14,removed: harmonic,3x fragment 20: frequency ratio 3.02 over 72 ms of overlap,False
+T08_1_sel_011,clean,15,removed: harmonic,5x fragment 18: frequency ratio 5.09 over 100 ms of overlap,False
+T08_1_sel_011,clean,16,removed: harmonic,5x fragment 18: frequency ratio 4.94 over 42 ms of overlap,False
+T08_1_sel_011,clean,17,removed: harmonic,4x fragment 19: frequency ratio 4.03 over 80 ms of overlap,False
+T08_1_sel_011,clean,20,removed: harmonic,2x fragment 18: frequency ratio 2.02 over 112 ms of overlap,False
+T08_1_sel_011,clean,21,removed: harmonic,2x fragment 19: frequency ratio 2.00 over 52 ms of overlap,False
+T08_1_sel_011,clean,22,removed: harmonic,2x fragment 19: frequency ratio 1.99 over 158 ms of overlap,False
+T08_1_sel_011,clean,23,removed: harmonic,3x fragment 18: frequency ratio 3.04 over 88 ms of overlap,False
+T08_1_sel_011,clean,24,removed: harmonic,3x fragment 19: frequency ratio 3.00 over 62 ms of overlap,False
+T08_1_sel_011,clean,25,removed: harmonic,3x fragment 19: frequency ratio 3.00 over 74 ms of overlap,False
+T08_1_sel_011,clean,26,removed: harmonic,3x fragment 18: frequency ratio 3.03 over 34 ms of overlap,False
+T08_1_sel_011,clean,27,removed: harmonic,3x fragment 28: frequency ratio 2.98 over 68 ms of overlap,False
+T08_1_sel_011,clean,30,removed: harmonic,2x fragment 28: frequency ratio 1.98 over 152 ms of overlap,False
+T08_1_sel_011,clean,31,removed: harmonic,2x fragment 28: frequency ratio 2.01 over 66 ms of overlap,False
+T08_1_sel_011,clean,32,removed: harmonic,4x fragment 28: frequency ratio 4.00 over 100 ms of overlap,False
+T08_1_sel_011,clean,33,removed: harmonic,3x fragment 28: frequency ratio 2.97 over 46 ms of overlap,False
+T08_1_sel_011,clean,34,removed: harmonic,3x fragment 28: frequency ratio 2.94 over 42 ms of overlap,False
+T08_1_sel_012,clean,0,removed: harmonic,3x fragment 3: frequency ratio 3.03 over 94 ms of overlap,False
+T08_1_sel_012,clean,1,removed: harmonic,4x fragment 3: frequency ratio 4.05 over 144 ms of overlap,False
+T08_1_sel_012,clean,2,removed: harmonic,4x fragment 3: frequency ratio 4.00 over 52 ms of overlap,False
+T08_1_sel_012,clean,4,removed: harmonic,2x fragment 3: frequency ratio 1.98 over 510 ms of overlap,False
+T08_1_sel_012,clean,5,removed: harmonic,2x fragment 3: frequency ratio 2.01 over 74 ms of overlap,False
+T08_1_sel_012,clean,6,removed: harmonic,2x fragment 3: frequency ratio 2.01 over 94 ms of overlap,False
+T08_1_sel_012,clean,7,removed: harmonic,2x fragment 3: frequency ratio 2.02 over 52 ms of overlap,False
+T08_1_sel_012,clean,8,removed: harmonic,2x fragment 3: frequency ratio 2.01 over 126 ms of overlap,False
+T08_1_sel_012,clean,9,removed: harmonic,2x fragment 3: frequency ratio 2.04 over 40 ms of overlap,False
+T08_1_sel_012,clean,10,removed: harmonic,2x fragment 3: frequency ratio 1.99 over 64 ms of overlap,False
+T08_1_sel_012,clean,11,removed: harmonic,2x fragment 3: frequency ratio 2.00 over 74 ms of overlap,False
+T08_1_sel_012,clean,12,removed: harmonic,3x fragment 3: frequency ratio 3.01 over 152 ms of overlap,False
+T08_1_sel_012,clean,13,removed: harmonic,3x fragment 3: frequency ratio 3.00 over 52 ms of overlap,False
+T08_1_sel_012,clean,14,removed: harmonic,3x fragment 3: frequency ratio 2.99 over 36 ms of overlap,False
+T08_1_sel_012,clean,15,removed: harmonic,3x fragment 3: frequency ratio 3.02 over 70 ms of overlap,False
+T08_1_sel_012,clean,16,removed: harmonic,4x fragment 3: frequency ratio 4.01 over 134 ms of overlap,False
+T08_1_sel_012,clean,19,removed: harmonic,2x fragment 17: frequency ratio 2.02 over 54 ms of overlap,False
+T08_1_sel_012,clean,20,removed: harmonic,2x fragment 17: frequency ratio 2.04 over 48 ms of overlap,False
+T08_1_sel_012,clean,21,removed: harmonic,3x fragment 17: frequency ratio 3.15 over 92 ms of overlap,False
+T08_1_sel_012,clean,22,removed: harmonic,3x fragment 18: frequency ratio 3.00 over 104 ms of overlap,False
+T08_1_sel_012,clean,23,removed: harmonic,3x fragment 18: frequency ratio 3.00 over 48 ms of overlap,False
+T08_1_sel_012,clean,25,removed: harmonic,2x fragment 24: frequency ratio 2.00 over 122 ms of overlap,False
+T08_1_sel_012,clean,26,removed: harmonic,2x fragment 24: frequency ratio 2.00 over 146 ms of overlap,False
+T08_1_sel_012,clean,27,removed: harmonic,2x fragment 24: frequency ratio 2.02 over 68 ms of overlap,False
+T08_1_sel_012,clean,28,removed: harmonic,2x fragment 24: frequency ratio 1.98 over 96 ms of overlap,False
+T08_1_sel_012,clean,29,removed: harmonic,3x fragment 24: frequency ratio 2.98 over 98 ms of overlap,False
+T08_1_sel_012,clean,30,removed: harmonic,3x fragment 24: frequency ratio 3.01 over 180 ms of overlap,False
+T08_1_sel_012,clean,31,removed: harmonic,3x fragment 24: frequency ratio 2.98 over 108 ms of overlap,False
+T08_1_sel_012,clean,32,removed: harmonic,3x fragment 24: frequency ratio 3.01 over 70 ms of overlap,False
+T08_1_sel_012,clean,33,removed: harmonic,3x fragment 24: frequency ratio 2.99 over 80 ms of overlap,False
+T08_1_sel_012,clean,34,removed: harmonic,4x fragment 24: frequency ratio 3.72 over 108 ms of overlap,False
+T08_1_sel_013,clean,0,removed: harmonic,4x fragment 4: frequency ratio 3.99 over 54 ms of overlap,False
+T08_1_sel_013,clean,5,removed: tone,"108 ms within 500 Hz, at 19875 Hz",False
+T08_1_sel_013,clean,6,removed: harmonic,2x fragment 1: frequency ratio 2.00 over 118 ms of overlap,False
+T08_1_sel_013,clean,7,removed: harmonic,2x fragment 3: frequency ratio 2.02 over 52 ms of overlap,False
+T08_1_sel_013,clean,8,removed: harmonic,3x fragment 2: frequency ratio 3.06 over 54 ms of overlap,False
+T08_1_sel_013,clean,9,removed: harmonic,3x fragment 3: frequency ratio 3.05 over 52 ms of overlap,False
+T08_1_sel_013,clean,10,removed: harmonic,3x fragment 3: frequency ratio 3.01 over 68 ms of overlap,False
+T08_1_sel_013,clean,12,removed: harmonic,4x fragment 14: frequency ratio 4.00 over 56 ms of overlap,False
+T08_1_sel_013,clean,13,removed: harmonic,4x fragment 14: frequency ratio 3.71 over 70 ms of overlap,False
+T08_1_sel_013,clean,15,removed: harmonic,2x fragment 14: frequency ratio 2.03 over 42 ms of overlap,False
+T08_1_sel_013,clean,16,removed: harmonic,2x fragment 14: frequency ratio 2.00 over 106 ms of overlap,False
+T08_1_sel_013,clean,17,removed: harmonic,2x fragment 11: frequency ratio 2.07 over 34 ms of overlap,False
+T08_1_sel_013,clean,18,removed: harmonic,3x fragment 11: frequency ratio 3.11 over 66 ms of overlap,False
+T08_1_sel_013,clean,19,removed: harmonic,3x fragment 14: frequency ratio 3.00 over 120 ms of overlap,False
+T08_1_sel_013,clean,21,removed: harmonic,2x fragment 20: frequency ratio 2.00 over 158 ms of overlap,False
+T08_1_sel_013,clean,22,removed: harmonic,2x fragment 20: frequency ratio 2.00 over 120 ms of overlap,False
+T08_1_sel_013,clean,23,removed: harmonic,2x fragment 20: frequency ratio 2.00 over 74 ms of overlap,False
+T08_1_sel_013,clean,24,removed: harmonic,2x fragment 20: frequency ratio 2.03 over 70 ms of overlap,False
+T08_1_sel_013,clean,25,removed: harmonic,2x fragment 20: frequency ratio 1.98 over 92 ms of overlap,False
+T08_1_sel_013,clean,26,removed: harmonic,3x fragment 20: frequency ratio 3.00 over 174 ms of overlap,False
+T08_1_sel_013,clean,27,removed: harmonic,3x fragment 20: frequency ratio 3.01 over 182 ms of overlap,False
+T08_1_sel_013,clean,28,removed: harmonic,3x fragment 20: frequency ratio 3.03 over 106 ms of overlap,False
+T08_1_sel_013,clean,29,removed: harmonic,3x fragment 20: frequency ratio 3.01 over 84 ms of overlap,False
+T08_1_sel_013,clean,30,removed: harmonic,4x fragment 20: frequency ratio 3.73 over 92 ms of overlap,False
+T08_1_sel_015,clean,1,removed: harmonic,"2x fragment 0: frequency ratio 1.85 over 52 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_015,clean,3,removed: harmonic,2x fragment 2: frequency ratio 2.00 over 90 ms of overlap,False
+T08_1_sel_015,clean,4,removed: harmonic,2x fragment 2: frequency ratio 2.00 over 130 ms of overlap,False
+T08_1_sel_015,clean,5,removed: harmonic,2x fragment 2: frequency ratio 2.00 over 50 ms of overlap,False
+T08_1_sel_015,clean,6,removed: harmonic,3x fragment 2: frequency ratio 3.00 over 84 ms of overlap,False
+T08_1_sel_015,clean,9,removed: harmonic,2x fragment 7: frequency ratio 2.06 over 68 ms of overlap,False
+T08_1_sel_015,clean,10,removed: harmonic,2x fragment 7: frequency ratio 2.00 over 174 ms of overlap,False
+T08_1_sel_015,clean,11,removed: harmonic,3x fragment 8: frequency ratio 3.02 over 110 ms of overlap,False
+T08_1_sel_015,clean,12,removed: harmonic,4x fragment 8: frequency ratio 3.93 over 106 ms of overlap,False
+T08_1_sel_015,clean,13,removed: harmonic,3x fragment 7: frequency ratio 2.99 over 128 ms of overlap,False
+T08_1_sel_015,clean,14,removed: harmonic,3x fragment 7: frequency ratio 3.02 over 78 ms of overlap,False
+T08_1_sel_015,clean,15,removed: harmonic,3x fragment 7: frequency ratio 3.08 over 64 ms of overlap,False
+T08_1_sel_015,clean,16,removed: harmonic,3x fragment 7: frequency ratio 3.00 over 92 ms of overlap,False
+T08_1_sel_015,clean,17,removed: harmonic,4x fragment 7: frequency ratio 4.00 over 60 ms of overlap,False
+T08_1_sel_016,clean,0,removed: tone,"196 ms within 875 Hz, at 6250 Hz",False
+T08_1_sel_016,clean,1,removed: harmonic,3x fragment 2: frequency ratio 3.05 over 62 ms of overlap,False
+T08_1_sel_016,clean,3,removed: harmonic,2x fragment 2: frequency ratio 2.00 over 118 ms of overlap,False
+T08_1_sel_016,clean,4,removed: harmonic,2x fragment 2: frequency ratio 2.00 over 150 ms of overlap,False
+T08_1_sel_016,clean,5,removed: harmonic,2x fragment 2: frequency ratio 1.96 over 88 ms of overlap,False
+T08_1_sel_016,clean,6,removed: harmonic,3x fragment 2: frequency ratio 3.01 over 124 ms of overlap,False
+T08_1_sel_016,clean,7,removed: harmonic,3x fragment 11: frequency ratio 3.02 over 110 ms of overlap,False
+T08_1_sel_016,clean,8,removed: harmonic,3x fragment 11: frequency ratio 3.01 over 68 ms of overlap,False
+T08_1_sel_016,clean,9,removed: harmonic,3x fragment 11: frequency ratio 3.00 over 196 ms of overlap,False
+T08_1_sel_016,clean,10,removed: harmonic,3x fragment 11: frequency ratio 3.00 over 92 ms of overlap,False
+T08_1_sel_016,clean,12,removed: harmonic,2x fragment 11: frequency ratio 2.02 over 126 ms of overlap,False
+T08_1_sel_016,clean,13,removed: harmonic,2x fragment 11: frequency ratio 2.00 over 40 ms of overlap,False
+T08_1_sel_016,clean,14,removed: harmonic,2x fragment 11: frequency ratio 2.01 over 228 ms of overlap,False
+T08_1_sel_016,clean,15,removed: harmonic,2x fragment 11: frequency ratio 2.00 over 92 ms of overlap,False
+T08_1_sel_016,clean,16,removed: harmonic,2x fragment 22: frequency ratio 1.98 over 66 ms of overlap,False
+T08_1_sel_016,clean,17,removed: harmonic,3x fragment 26: frequency ratio 3.02 over 72 ms of overlap,False
+T08_1_sel_016,clean,18,removed: harmonic,2x fragment 25: frequency ratio 2.06 over 36 ms of overlap,False
+T08_1_sel_016,clean,19,removed: harmonic,3x fragment 27: frequency ratio 3.03 over 56 ms of overlap,False
+T08_1_sel_016,clean,20,removed: harmonic,3x fragment 27: frequency ratio 3.00 over 52 ms of overlap,False
+T08_1_sel_016,clean,21,removed: harmonic,3x fragment 27: frequency ratio 3.01 over 144 ms of overlap,False
+T08_1_sel_016,clean,22,removed: harmonic,2x fragment 26: frequency ratio 2.01 over 116 ms of overlap,False
+T08_1_sel_016,clean,23,removed: harmonic,2x fragment 27: frequency ratio 2.01 over 66 ms of overlap,False
+T08_1_sel_016,clean,24,removed: harmonic,2x fragment 27: frequency ratio 2.00 over 58 ms of overlap,False
+T08_1_sel_016,clean,25,removed: harmonic,2x fragment 26: frequency ratio 2.05 over 42 ms of overlap,False
+T08_1_sel_016,clean,28,removed: harmonic,2x fragment 30: frequency ratio 1.98 over 68 ms of overlap,False
+T08_1_sel_016,clean,29,removed: harmonic,2x fragment 30: frequency ratio 1.94 over 64 ms of overlap,False
+T08_1_sel_017,clean,0,removed: harmonic,3x fragment 7: frequency ratio 3.02 over 68 ms of overlap,False
+T08_1_sel_017,clean,1,removed: harmonic,3x fragment 7: frequency ratio 3.12 over 40 ms of overlap,False
+T08_1_sel_017,clean,2,removed: harmonic,3x fragment 8: frequency ratio 3.00 over 124 ms of overlap,False
+T08_1_sel_017,clean,3,removed: harmonic,3x fragment 8: frequency ratio 3.00 over 102 ms of overlap,False
+T08_1_sel_017,clean,4,removed: harmonic,2x fragment 7: frequency ratio 2.00 over 158 ms of overlap,False
+T08_1_sel_017,clean,5,removed: harmonic,2x fragment 7: frequency ratio 2.06 over 44 ms of overlap,False
+T08_1_sel_017,clean,6,removed: harmonic,2x fragment 8: frequency ratio 2.00 over 52 ms of overlap,False
+T08_1_sel_017,clean,10,removed: harmonic,3x fragment 18: frequency ratio 3.06 over 66 ms of overlap,False
+T08_1_sel_017,clean,11,removed: harmonic,2x fragment 15: frequency ratio 1.85 over 78 ms of overlap,False
+T08_1_sel_017,clean,12,removed: harmonic,5x fragment 18: frequency ratio 5.02 over 96 ms of overlap,False
+T08_1_sel_017,clean,13,removed: harmonic,3x fragment 18: frequency ratio 3.00 over 66 ms of overlap,False
+T08_1_sel_017,clean,14,removed: harmonic,3x fragment 19: frequency ratio 3.01 over 56 ms of overlap,False
+T08_1_sel_017,clean,15,removed: harmonic,2x fragment 18: frequency ratio 2.00 over 158 ms of overlap,False
+T08_1_sel_017,clean,16,removed: harmonic,2x fragment 18: frequency ratio 1.99 over 28 ms of overlap,False
+T08_1_sel_017,clean,17,removed: harmonic,2x fragment 19: frequency ratio 1.98 over 84 ms of overlap,False
+T08_1_sel_017,clean,20,removed: harmonic,5x fragment 21: frequency ratio 5.06 over 54 ms of overlap,False
+T08_1_sel_017,clean,23,removed: harmonic,2x fragment 21: frequency ratio 2.02 over 68 ms of overlap,False
+T08_1_sel_017,clean,24,removed: harmonic,2x fragment 21: frequency ratio 1.99 over 118 ms of overlap,False
+T08_1_sel_017,clean,25,removed: harmonic,2x fragment 21: frequency ratio 2.02 over 146 ms of overlap,False
+T08_1_sel_017,clean,26,removed: harmonic,2x fragment 21: frequency ratio 2.00 over 94 ms of overlap,False
+T08_1_sel_017,clean,29,removed: tone,"126 ms within 375 Hz, at 30250 Hz",False
+T08_1_sel_019,clean,0,removed: tone,"168 ms within 750 Hz, at 15125 Hz",False
+T08_1_sel_019,clean,1,removed: tone,"152 ms within 875 Hz, at 30125 Hz",False
+T08_1_sel_019,clean,4,removed: harmonic,2x fragment 2: frequency ratio 2.02 over 102 ms of overlap,False
+T08_1_sel_019,clean,5,removed: harmonic,2x fragment 2: frequency ratio 2.00 over 72 ms of overlap,False
+T08_1_sel_019,clean,6,removed: harmonic,3x fragment 2: frequency ratio 3.16 over 44 ms of overlap,False
+T08_1_sel_019,clean,7,removed: harmonic,3x fragment 12: frequency ratio 3.03 over 70 ms of overlap,False
+T08_1_sel_019,clean,8,removed: harmonic,3x fragment 12: frequency ratio 2.99 over 28 ms of overlap,False
+T08_1_sel_019,clean,9,removed: harmonic,2x fragment 12: frequency ratio 2.02 over 174 ms of overlap,False
+T08_1_sel_019,clean,10,removed: harmonic,2x fragment 12: frequency ratio 1.96 over 52 ms of overlap,False
+T08_1_sel_019,clean,11,removed: harmonic,2x fragment 12: frequency ratio 1.97 over 86 ms of overlap,False
+T08_1_sel_019,clean,14,removed: harmonic,2x fragment 18: frequency ratio 2.00 over 138 ms of overlap,False
+T08_1_sel_019,clean,15,removed: harmonic,2x fragment 18: frequency ratio 2.00 over 156 ms of overlap,False
+T08_1_sel_019,clean,16,removed: harmonic,2x fragment 18: frequency ratio 2.01 over 110 ms of overlap,False
+T08_1_sel_019,clean,17,removed: harmonic,2x fragment 18: frequency ratio 2.02 over 74 ms of overlap,False
+T08_1_sel_019,clean,19,removed: tone,"152 ms within 125 Hz, at 19750 Hz",False
+T08_1_sel_019,clean,21,removed: harmonic,2x fragment 20: frequency ratio 2.01 over 58 ms of overlap,False
+T08_1_sel_019,clean,22,removed: harmonic,3x fragment 20: frequency ratio 3.02 over 66 ms of overlap,False
+T08_1_sel_023,clean,0,removed: harmonic,3x fragment 1: frequency ratio 3.01 over 66 ms of overlap,False
+T08_1_sel_023,clean,3,removed: harmonic,2x fragment 1: frequency ratio 2.02 over 112 ms of overlap,False
+T08_1_sel_023,clean,4,removed: harmonic,2x fragment 1: frequency ratio 1.99 over 72 ms of overlap,False
+T08_1_sel_023,clean,5,removed: harmonic,2x fragment 2: frequency ratio 2.00 over 164 ms of overlap,False
+T08_1_sel_023,clean,6,removed: harmonic,3x fragment 9: frequency ratio 3.04 over 162 ms of overlap,False
+T08_1_sel_023,clean,7,removed: harmonic,3x fragment 9: frequency ratio 3.01 over 170 ms of overlap,False
+T08_1_sel_023,clean,8,removed: harmonic,3x fragment 9: frequency ratio 2.95 over 76 ms of overlap,False
+T08_1_sel_023,clean,10,removed: harmonic,2x fragment 9: frequency ratio 2.01 over 190 ms of overlap,False
+T08_1_sel_023,clean,11,removed: harmonic,2x fragment 9: frequency ratio 2.02 over 66 ms of overlap,False
+T08_1_sel_023,clean,12,removed: harmonic,2x fragment 9: frequency ratio 2.00 over 262 ms of overlap,False
+T08_1_sel_023,clean,13,removed: harmonic,2x fragment 9: frequency ratio 1.99 over 58 ms of overlap,False
+T08_1_sel_023,clean,14,removed: harmonic,3x fragment 20: frequency ratio 3.00 over 80 ms of overlap,False
+T08_1_sel_023,clean,15,removed: harmonic,2x fragment 20: frequency ratio 2.01 over 64 ms of overlap,False
+T08_1_sel_023,clean,16,removed: harmonic,2x fragment 20: frequency ratio 2.00 over 68 ms of overlap,False
+T08_1_sel_023,clean,17,removed: harmonic,2x fragment 20: frequency ratio 1.98 over 98 ms of overlap,False
+T08_1_sel_023,clean,18,removed: harmonic,2x fragment 20: frequency ratio 2.00 over 226 ms of overlap,False
+T08_1_sel_023,clean,19,removed: harmonic,2x fragment 20: frequency ratio 2.02 over 90 ms of overlap,False
+T08_1_sel_023,clean,23,removed: harmonic,2x fragment 24: frequency ratio 2.01 over 58 ms of overlap,False
+T08_1_sel_023,clean,26,removed: harmonic,2x fragment 25: frequency ratio 2.01 over 214 ms of overlap,False
+T08_1_sel_023,clean,27,removed: harmonic,3x fragment 25: frequency ratio 3.01 over 148 ms of overlap,False
+T08_1_sel_025,clean,2,removed: harmonic,2x fragment 0: frequency ratio 2.01 over 100 ms of overlap,False
+T08_1_sel_025,clean,3,removed: harmonic,2x fragment 0: frequency ratio 1.97 over 44 ms of overlap,False
+T08_1_sel_025,clean,4,removed: harmonic,3x fragment 0: frequency ratio 3.08 over 36 ms of overlap,False
+T08_1_sel_025,clean,5,removed: harmonic,3x fragment 10: frequency ratio 3.00 over 54 ms of overlap,False
+T08_1_sel_025,clean,6,removed: harmonic,3x fragment 9: frequency ratio 3.02 over 72 ms of overlap,False
+T08_1_sel_025,clean,7,removed: harmonic,2x fragment 9: frequency ratio 2.01 over 62 ms of overlap,False
+T08_1_sel_025,clean,8,removed: harmonic,2x fragment 9: frequency ratio 1.99 over 172 ms of overlap,False
+T08_1_sel_025,clean,11,removed: harmonic,2x fragment 14: frequency ratio 2.00 over 150 ms of overlap,False
+T08_1_sel_025,clean,12,removed: harmonic,2x fragment 14: frequency ratio 2.01 over 62 ms of overlap,False
+T08_1_sel_025,clean,13,removed: harmonic,2x fragment 14: frequency ratio 1.99 over 76 ms of overlap,False
+T08_1_sel_025,clean,17,removed: tone,"148 ms within 125 Hz, at 19750 Hz",False
+T08_1_sel_025,clean,19,removed: harmonic,2x fragment 18: frequency ratio 2.01 over 162 ms of overlap,False
+T08_1_sel_025,clean,20,removed: harmonic,3x fragment 18: frequency ratio 3.01 over 98 ms of overlap,False
+T08_1_sel_025,clean,21,removed: harmonic,3x fragment 22: frequency ratio 3.11 over 54 ms of overlap,False
+T08_1_sel_025,clean,23,removed: harmonic,2x fragment 22: frequency ratio 2.00 over 194 ms of overlap,False
+T08_1_sel_025,clean,24,removed: harmonic,2x fragment 22: frequency ratio 1.97 over 54 ms of overlap,False
+T08_1_sel_025,clean,25,removed: harmonic,3x fragment 22: frequency ratio 3.00 over 60 ms of overlap,False
+T08_1_sel_026,clean,0,removed: harmonic,4x fragment 2: frequency ratio 4.02 over 78 ms of overlap,False
+T08_1_sel_026,clean,1,removed: harmonic,3x fragment 2: frequency ratio 3.06 over 76 ms of overlap,False
+T08_1_sel_026,clean,4,removed: harmonic,3x fragment 14: frequency ratio 3.00 over 64 ms of overlap,False
+T08_1_sel_026,clean,5,removed: harmonic,3x fragment 13: frequency ratio 3.00 over 108 ms of overlap,False
+T08_1_sel_026,clean,6,removed: harmonic,3x fragment 13: frequency ratio 2.97 over 42 ms of overlap,False
+T08_1_sel_026,clean,7,removed: harmonic,3x fragment 13: frequency ratio 3.01 over 72 ms of overlap,False
+T08_1_sel_026,clean,8,removed: harmonic,3x fragment 13: frequency ratio 3.06 over 36 ms of overlap,False
+T08_1_sel_026,clean,9,removed: harmonic,2x fragment 14: frequency ratio 2.02 over 134 ms of overlap,False
+T08_1_sel_026,clean,10,removed: harmonic,2x fragment 13: frequency ratio 1.99 over 210 ms of overlap,False
+T08_1_sel_026,clean,11,removed: harmonic,2x fragment 13: frequency ratio 2.04 over 32 ms of overlap,False
+T08_1_sel_026,clean,12,removed: harmonic,2x fragment 14: frequency ratio 2.05 over 58 ms of overlap,False
+T08_1_sel_026,clean,15,removed: harmonic,2x fragment 18: frequency ratio 2.01 over 190 ms of overlap,False
+T08_1_sel_026,clean,16,removed: harmonic,2x fragment 18: frequency ratio 2.00 over 62 ms of overlap,False
+T08_1_sel_026,clean,17,removed: harmonic,2x fragment 18: frequency ratio 2.00 over 46 ms of overlap,False
+T08_1_sel_026,clean,20,removed: harmonic,2x fragment 26: frequency ratio 1.96 over 128 ms of overlap,False
+T08_1_sel_026,clean,21,removed: harmonic,2x fragment 26: frequency ratio 1.92 over 72 ms of overlap,False
+T08_1_sel_026,clean,22,removed: harmonic,2x fragment 26: frequency ratio 1.90 over 50 ms of overlap,False
+T08_1_sel_026,clean,23,removed: harmonic,2x fragment 26: frequency ratio 2.00 over 32 ms of overlap,False
+T08_1_sel_026,clean,24,removed: harmonic,3x fragment 27: frequency ratio 3.00 over 64 ms of overlap,False
+T08_1_sel_026,clean,25,removed: harmonic,3x fragment 27: frequency ratio 3.01 over 102 ms of overlap,False
+T08_1_sel_028,clean,0,removed: harmonic,5x fragment 1: frequency ratio 5.02 over 134 ms of overlap,False
+T08_1_sel_028,clean,2,removed: harmonic,2x fragment 1: frequency ratio 2.02 over 152 ms of overlap,False
+T08_1_sel_028,clean,3,removed: harmonic,2x fragment 1: frequency ratio 2.01 over 58 ms of overlap,False
+T08_1_sel_028,clean,4,removed: harmonic,2x fragment 1: frequency ratio 2.01 over 186 ms of overlap,False
+T08_1_sel_028,clean,5,removed: harmonic,3x fragment 1: frequency ratio 3.06 over 80 ms of overlap,False
+T08_1_sel_028,clean,6,removed: harmonic,3x fragment 1: frequency ratio 2.98 over 52 ms of overlap,False
+T08_1_sel_028,clean,7,removed: harmonic,3x fragment 1: frequency ratio 3.04 over 48 ms of overlap,False
+T08_1_sel_028,clean,8,removed: harmonic,3x fragment 1: frequency ratio 3.00 over 90 ms of overlap,False
+T08_1_sel_028,clean,9,removed: harmonic,3x fragment 1: frequency ratio 2.97 over 104 ms of overlap,False
+T08_1_sel_028,clean,10,removed: harmonic,3x fragment 1: frequency ratio 2.98 over 62 ms of overlap,False
+T08_1_sel_028,clean,11,removed: harmonic,3x fragment 12: frequency ratio 3.02 over 86 ms of overlap,False
+T08_1_sel_028,clean,13,removed: harmonic,3x fragment 12: frequency ratio 3.01 over 60 ms of overlap,False
+T08_1_sel_028,clean,14,removed: harmonic,3x fragment 12: frequency ratio 2.99 over 132 ms of overlap,False
+T08_1_sel_028,clean,15,removed: harmonic,3x fragment 16: frequency ratio 2.98 over 70 ms of overlap,False
+T08_1_sel_028,clean,18,removed: harmonic,2x fragment 16: frequency ratio 2.00 over 116 ms of overlap,False
+T08_1_sel_028,clean,19,removed: harmonic,2x fragment 16: frequency ratio 2.00 over 96 ms of overlap,False
+T08_1_sel_028,clean,20,removed: harmonic,2x fragment 16: frequency ratio 1.99 over 116 ms of overlap,False
+T08_1_sel_028,clean,21,removed: harmonic,2x fragment 16: frequency ratio 2.02 over 50 ms of overlap,False
+T08_1_sel_028,clean,22,removed: harmonic,2x fragment 16: frequency ratio 1.98 over 52 ms of overlap,False
+T08_1_sel_028,clean,24,removed: tone,"186 ms within 125 Hz, at 20000 Hz",False
+T08_1_sel_028,clean,25,removed: tone,"202 ms within 125 Hz, at 27750 Hz",False
+T08_1_sel_028,clean,17,removed: tone band,"flat piece at 20000 Hz, within 300 Hz of the tone at 20000 Hz",True
+T08_1_sel_032,clean,2,removed: tone,"324 ms within 250 Hz, at 27625 Hz",False
+T08_1_sel_032,clean,3,removed: tone,"234 ms within 875 Hz, at 20000 Hz",False
+T08_1_sel_032,clean,5,removed: tone,"184 ms within 0 Hz, at 41000 Hz",False
+T08_1_sel_032,clean,6,removed: tone,"256 ms within 0 Hz, at 19875 Hz",False
+T08_1_sel_032,clean,7,removed: harmonic,2x fragment 10: frequency ratio 2.01 over 106 ms of overlap,False
+T08_1_sel_032,clean,8,removed: harmonic,3x fragment 9: frequency ratio 3.23 over 54 ms of overlap,False
+T08_1_sel_032,clean,12,removed: harmonic,"4x fragment 13: frequency ratio 4.03 over 54 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_032,clean,14,removed: harmonic,2x fragment 13: frequency ratio 2.00 over 130 ms of overlap,False
+T08_1_sel_032,clean,15,removed: harmonic,2x fragment 13: frequency ratio 2.02 over 72 ms of overlap,False
+T08_1_sel_032,clean,16,removed: harmonic,2x fragment 13: frequency ratio 1.98 over 88 ms of overlap,False
+T08_1_sel_032,clean,17,removed: harmonic,2x fragment 13: frequency ratio 2.00 over 148 ms of overlap,False
+T08_1_sel_032,clean,18,removed: harmonic,3x fragment 13: frequency ratio 3.02 over 96 ms of overlap,False
+T08_1_sel_032,clean,19,removed: harmonic,3x fragment 13: frequency ratio 3.01 over 192 ms of overlap,False
+T08_1_sel_032,clean,20,removed: harmonic,3x fragment 13: frequency ratio 3.02 over 52 ms of overlap,False
+T08_1_sel_032,clean,21,removed: harmonic,3x fragment 13: frequency ratio 2.97 over 76 ms of overlap,False
+T08_1_sel_032,clean,22,removed: harmonic,3x fragment 23: frequency ratio 3.02 over 66 ms of overlap,False
+T08_1_sel_032,clean,24,removed: harmonic,2x fragment 23: frequency ratio 2.00 over 134 ms of overlap,False
+T08_1_sel_032,clean,25,removed: harmonic,2x fragment 23: frequency ratio 2.01 over 176 ms of overlap,False
+T08_1_sel_032,clean,26,removed: harmonic,2x fragment 23: frequency ratio 2.00 over 100 ms of overlap,False
+T08_1_sel_032,clean,27,removed: harmonic,3x fragment 23: frequency ratio 3.01 over 136 ms of overlap,False
+T08_1_sel_032,clean,28,removed: harmonic,3x fragment 23: frequency ratio 3.01 over 58 ms of overlap,False
+T08_1_sel_032,clean,29,removed: harmonic,3x fragment 36: frequency ratio 3.01 over 70 ms of overlap,False
+T08_1_sel_032,clean,30,removed: harmonic,5x fragment 35: frequency ratio 5.04 over 104 ms of overlap,False
+T08_1_sel_032,clean,31,removed: harmonic,4x fragment 35: frequency ratio 4.04 over 68 ms of overlap,False
+T08_1_sel_032,clean,32,removed: harmonic,4x fragment 35: frequency ratio 3.99 over 102 ms of overlap,False
+T08_1_sel_032,clean,33,removed: harmonic,4x fragment 35: frequency ratio 3.99 over 78 ms of overlap,False
+T08_1_sel_032,clean,36,removed: harmonic,2x fragment 35: frequency ratio 2.00 over 136 ms of overlap,False
+T08_1_sel_032,clean,37,removed: harmonic,2x fragment 35: frequency ratio 2.00 over 174 ms of overlap,False
+T08_1_sel_032,clean,38,removed: harmonic,2x fragment 35: frequency ratio 2.01 over 88 ms of overlap,False
+T08_1_sel_032,clean,11,removed: tone band,"flat piece at 19875 Hz, within 300 Hz of the tone at 19875 Hz",True
+T08_1_sel_033,clean,2,removed: harmonic,2x fragment 0: frequency ratio 2.01 over 104 ms of overlap,False
+T08_1_sel_033,clean,3,removed: tone,"162 ms within 875 Hz, at 45375 Hz",False
+T08_1_sel_033,clean,5,removed: harmonic,2x fragment 4: frequency ratio 2.00 over 114 ms of overlap,False
+T08_1_sel_033,clean,6,removed: harmonic,2x fragment 4: frequency ratio 2.01 over 84 ms of overlap,False
+T08_1_sel_033,clean,7,removed: harmonic,2x fragment 4: frequency ratio 2.00 over 82 ms of overlap,False
+T08_1_sel_033,clean,8,removed: harmonic,2x fragment 4: frequency ratio 2.01 over 120 ms of overlap,False
+T08_1_sel_033,clean,9,removed: harmonic,2x fragment 4: frequency ratio 2.02 over 70 ms of overlap,False
+T08_1_sel_033,clean,10,removed: harmonic,2x fragment 4: frequency ratio 1.99 over 80 ms of overlap,False
+T08_1_sel_033,clean,11,removed: harmonic,3x fragment 4: frequency ratio 3.00 over 188 ms of overlap,False
+T08_1_sel_033,clean,12,removed: harmonic,3x fragment 4: frequency ratio 3.02 over 140 ms of overlap,False
+T08_1_sel_033,clean,13,removed: harmonic,3x fragment 4: frequency ratio 2.95 over 120 ms of overlap,False
+T08_1_sel_033,clean,14,removed: harmonic,3x fragment 4: frequency ratio 3.02 over 100 ms of overlap,False
+T08_1_sel_033,clean,16,removed: harmonic,2x fragment 15: frequency ratio 2.00 over 156 ms of overlap,False
+T08_1_sel_033,clean,17,removed: harmonic,2x fragment 15: frequency ratio 2.00 over 80 ms of overlap,False
+T08_1_sel_033,clean,18,removed: harmonic,2x fragment 15: frequency ratio 1.96 over 60 ms of overlap,False
+T08_1_sel_033,clean,19,removed: harmonic,3x fragment 15: frequency ratio 3.00 over 150 ms of overlap,False
+T08_1_sel_033,clean,20,removed: harmonic,4x fragment 23: frequency ratio 4.04 over 90 ms of overlap,False
+T08_1_sel_033,clean,21,removed: harmonic,5x fragment 23: frequency ratio 5.05 over 88 ms of overlap,False
+T08_1_sel_033,clean,24,removed: harmonic,2x fragment 23: frequency ratio 2.00 over 148 ms of overlap,False
+T08_1_sel_033,clean,25,removed: harmonic,2x fragment 23: frequency ratio 2.01 over 98 ms of overlap,False
+T08_1_sel_033,clean,26,removed: harmonic,2x fragment 23: frequency ratio 2.01 over 118 ms of overlap,False
+T08_1_sel_033,clean,27,removed: harmonic,2x fragment 23: frequency ratio 2.01 over 84 ms of overlap,False
+T08_1_sel_033,clean,28,removed: harmonic,3x fragment 30: frequency ratio 3.02 over 64 ms of overlap,False
+T08_1_sel_033,clean,29,removed: harmonic,"4x fragment 30: frequency ratio 4.10 over 62 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_033,clean,31,removed: harmonic,2x fragment 30: frequency ratio 2.02 over 84 ms of overlap,False
+T08_1_sel_033,clean,32,removed: harmonic,2x fragment 30: frequency ratio 2.00 over 166 ms of overlap,False
+T08_1_sel_033,clean,33,removed: harmonic,2x fragment 30: frequency ratio 2.03 over 84 ms of overlap,False
+T08_1_sel_033,clean,34,removed: harmonic,2x fragment 30: frequency ratio 2.00 over 128 ms of overlap,False
+T08_1_sel_033,clean,35,removed: harmonic,3x fragment 30: frequency ratio 3.01 over 78 ms of overlap,False
+T08_1_sel_033,clean,36,removed: harmonic,3x fragment 30: frequency ratio 2.98 over 72 ms of overlap,False
+T08_1_sel_033,clean,37,removed: harmonic,3x fragment 30: frequency ratio 3.04 over 86 ms of overlap,False
+T08_1_sel_033,clean,38,removed: tone,"110 ms within 250 Hz, at 30625 Hz",False
+T08_1_sel_037,clean,0,removed: tone,"442 ms within 375 Hz, at 27625 Hz",False
+T08_1_sel_037,clean,1,removed: harmonic,2x fragment 4: frequency ratio 1.92 over 202 ms of overlap,False
+T08_1_sel_037,clean,2,removed: harmonic,2x fragment 4: frequency ratio 1.95 over 446 ms of overlap,False
+T08_1_sel_037,clean,3,removed: tone,"208 ms within 750 Hz, at 21000 Hz",False
+T08_1_sel_037,clean,5,removed: tone,"202 ms within 500 Hz, at 19875 Hz",False
+T08_1_sel_037,clean,6,removed: harmonic,2x fragment 7: frequency ratio 1.92 over 80 ms of overlap,False
+T08_1_sel_037,clean,9,removed: tone,"128 ms within 250 Hz, at 26375 Hz",False
+T08_1_sel_037,clean,12,removed: tone,"112 ms within 375 Hz, at 27625 Hz",False
+T08_1_sel_037,clean,13,removed: harmonic,2x fragment 15: frequency ratio 2.01 over 322 ms of overlap,False
+T08_1_sel_037,clean,14,removed: tone,"168 ms within 375 Hz, at 6750 Hz",False
+T08_1_sel_040,clean,1,removed: harmonic,3x fragment 0: frequency ratio 2.98 over 66 ms of overlap,False
+T08_1_sel_040,clean,2,removed: tone,"514 ms within 375 Hz, at 19875 Hz",False
+T08_1_sel_040,clean,3,removed: tone,"514 ms within 375 Hz, at 19875 Hz",False
+T08_1_sel_040,clean,4,removed: harmonic,2x fragment 8: frequency ratio 2.00 over 50 ms of overlap,False
+T08_1_sel_040,clean,5,removed: harmonic,3x fragment 12: frequency ratio 3.00 over 168 ms of overlap,False
+T08_1_sel_040,clean,6,removed: harmonic,3x fragment 12: frequency ratio 2.88 over 68 ms of overlap,False
+T08_1_sel_040,clean,7,removed: harmonic,3x fragment 12: frequency ratio 2.95 over 86 ms of overlap,False
+T08_1_sel_040,clean,8,removed: harmonic,2x fragment 12: frequency ratio 2.00 over 196 ms of overlap,False
+T08_1_sel_040,clean,9,removed: harmonic,2x fragment 12: frequency ratio 1.98 over 68 ms of overlap,False
+T08_1_sel_040,clean,10,removed: harmonic,2x fragment 12: frequency ratio 1.99 over 58 ms of overlap,False
+T08_1_sel_040,clean,11,removed: harmonic,2x fragment 12: frequency ratio 2.01 over 72 ms of overlap,False
+T08_1_sel_040,clean,14,removed: harmonic,2x fragment 16: frequency ratio 1.98 over 82 ms of overlap,False
+T08_1_sel_040,clean,15,removed: tone,"242 ms within 250 Hz, at 19750 Hz",False
+T08_1_sel_040,clean,21,removed: tone,"170 ms within 625 Hz, at 20875 Hz",False
+T08_1_sel_040,clean,22,removed: tone,"170 ms within 375 Hz, at 19875 Hz",False
+T08_1_sel_040,clean,23,removed: harmonic,"2x fragment 20: frequency ratio 1.88 over 64 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_040,clean,24,removed: tone,"262 ms within 125 Hz, at 27625 Hz",False
+T08_1_sel_042,clean,0,removed: harmonic,2x fragment 1: frequency ratio 2.00 over 82 ms of overlap,False
+T08_1_sel_042,clean,2,removed: harmonic,2x fragment 5: frequency ratio 2.00 over 98 ms of overlap,False
+T08_1_sel_042,clean,3,removed: tone,"278 ms within 125 Hz, at 19750 Hz",False
+T08_1_sel_042,clean,4,removed: harmonic,"3x fragment 7: frequency ratio 3.02 over 56 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_042,clean,9,removed: tone,"108 ms within 875 Hz, at 30875 Hz",False
+T08_1_sel_042,clean,12,removed: tone,"464 ms within 375 Hz, at 20250 Hz",False
+T08_1_sel_042,clean,13,removed: tone,"546 ms within 750 Hz, at 20875 Hz",False
+T08_1_sel_042,clean,14,removed: tone,"580 ms within 250 Hz, at 19875 Hz",False
+T08_1_sel_042,clean,15,removed: tone,"418 ms within 125 Hz, at 27625 Hz",False
+T08_1_sel_042,clean,17,removed: tone,"326 ms within 375 Hz, at 19875 Hz",False
+T08_1_sel_042,clean,10,removed: tone band,"flat piece at 27750 Hz, within 300 Hz of the tone at 27625 Hz",True
+T08_1_sel_044,clean,0,removed: tone,"184 ms within 875 Hz, at 42125 Hz",False
+T08_1_sel_044,clean,2,removed: harmonic,"3x fragment 1: frequency ratio 3.10 over 42 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_044,clean,3,removed: tone,"376 ms within 0 Hz, at 20875 Hz",False
+T08_1_sel_044,clean,4,removed: tone,"174 ms within 250 Hz, at 17250 Hz",False
+T08_1_sel_044,clean,5,removed: tone,"278 ms within 125 Hz, at 27625 Hz",False
+T08_1_sel_044,clean,7,removed: harmonic,2x fragment 15: frequency ratio 1.98 over 40 ms of overlap,False
+T08_1_sel_044,clean,8,removed: harmonic,2x fragment 16: frequency ratio 2.01 over 108 ms of overlap,False
+T08_1_sel_044,clean,10,removed: tone,"118 ms within 625 Hz, at 27625 Hz",False
+T08_1_sel_044,clean,11,removed: lone harmonic,"no lower fragment, but a fundamental at 1/2 of its frequency at 100% of its moments; flat, so blocked as a tone",True
+T08_1_sel_044,clean,12,removed: harmonic,2x fragment 18: frequency ratio 2.00 over 228 ms of overlap,False
+T08_1_sel_044,clean,13,removed: tone,"700 ms within 375 Hz, at 20875 Hz",False
+T08_1_sel_044,clean,14,removed: tone,"128 ms within 875 Hz, at 41500 Hz",False
+T08_1_sel_044,clean,19,removed: tone,"138 ms within 0 Hz, at 27625 Hz",False
+T08_1_sel_044,clean,21,removed: harmonic,2x fragment 22: frequency ratio 2.00 over 62 ms of overlap,False
+T08_1_sel_044,clean,23,removed: harmonic,2x fragment 22: frequency ratio 2.00 over 252 ms of overlap,False
+T08_1_sel_044,clean,24,removed: harmonic,3x fragment 22: frequency ratio 3.00 over 262 ms of overlap,False
+T08_1_sel_044,clean,25,removed: harmonic,"3x fragment 22: frequency ratio 3.23 over 52 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_044,clean,6,removed: tone band,"flat piece at 42250 Hz, within 300 Hz of the tone at 42125 Hz",True
+T08_1_sel_044,clean,9,removed: tone band,"flat piece at 27750 Hz, within 300 Hz of the tone at 27625 Hz",True
+T08_1_sel_044,clean,20,removed: tone band,"flat piece at 42250 Hz, within 300 Hz of the tone at 42125 Hz",True
+T08_1_sel_051,clean,0,removed: harmonic,3x fragment 3: frequency ratio 3.02 over 100 ms of overlap,False
+T08_1_sel_051,clean,1,removed: harmonic,2x fragment 3: frequency ratio 2.01 over 62 ms of overlap,False
+T08_1_sel_051,clean,2,removed: harmonic,2x fragment 3: frequency ratio 2.01 over 88 ms of overlap,False
+T08_1_sel_051,clean,5,removed: harmonic,3x fragment 3: frequency ratio 2.95 over 50 ms of overlap,False
+T08_1_sel_051,clean,6,removed: tone,"702 ms within 750 Hz, at 27625 Hz",False
+T08_1_sel_051,clean,8,removed: harmonic,2x fragment 7: frequency ratio 2.04 over 62 ms of overlap,False
+T08_1_sel_051,clean,9,removed: harmonic,2x fragment 4: frequency ratio 2.00 over 54 ms of overlap,False
+T08_1_sel_051,clean,10,removed: harmonic,2x fragment 14: frequency ratio 2.02 over 84 ms of overlap,False
+T08_1_sel_051,clean,11,removed: harmonic,2x fragment 14: frequency ratio 1.96 over 72 ms of overlap,False
+T08_1_sel_051,clean,12,removed: harmonic,2x fragment 14: frequency ratio 2.00 over 50 ms of overlap,False
+T08_1_sel_051,clean,13,removed: harmonic,2x fragment 14: frequency ratio 2.01 over 64 ms of overlap,False
+T08_1_sel_051,clean,17,removed: harmonic,2x fragment 16: frequency ratio 2.00 over 104 ms of overlap,False
+T08_1_sel_051,clean,18,removed: harmonic,2x fragment 16: frequency ratio 2.01 over 116 ms of overlap,False
+T08_1_sel_051,clean,19,removed: harmonic,2x fragment 16: frequency ratio 2.00 over 196 ms of overlap,False
+T08_1_sel_051,clean,20,removed: harmonic,2x fragment 16: frequency ratio 2.03 over 74 ms of overlap,False
+T08_1_sel_051,clean,21,removed: harmonic,4x fragment 23: frequency ratio 4.02 over 64 ms of overlap,False
+T08_1_sel_051,clean,22,removed: harmonic,3x fragment 23: frequency ratio 3.00 over 86 ms of overlap,False
+T08_1_sel_051,clean,25,removed: harmonic,2x fragment 23: frequency ratio 2.02 over 116 ms of overlap,False
+T08_1_sel_051,clean,26,removed: harmonic,2x fragment 23: frequency ratio 2.00 over 52 ms of overlap,False
+T08_1_sel_053,clean,1,removed: harmonic,2x fragment 0: frequency ratio 2.00 over 210 ms of overlap,False
+T08_1_sel_053,clean,2,removed: harmonic,3x fragment 0: frequency ratio 3.00 over 156 ms of overlap,False
+T08_1_sel_053,clean,3,removed: harmonic,4x fragment 5: frequency ratio 4.06 over 54 ms of overlap,False
+T08_1_sel_053,clean,6,removed: harmonic,2x fragment 5: frequency ratio 2.02 over 84 ms of overlap,False
+T08_1_sel_053,clean,7,removed: harmonic,2x fragment 4: frequency ratio 1.99 over 52 ms of overlap,False
+T08_1_sel_053,clean,8,removed: harmonic,2x fragment 4: frequency ratio 2.00 over 164 ms of overlap,False
+T08_1_sel_053,clean,10,removed: harmonic,2x fragment 9: frequency ratio 2.00 over 116 ms of overlap,False
+T08_1_sel_053,clean,11,removed: harmonic,2x fragment 9: frequency ratio 2.01 over 116 ms of overlap,False
+T08_1_sel_053,clean,12,removed: harmonic,2x fragment 9: frequency ratio 2.01 over 138 ms of overlap,False
+T08_1_sel_053,clean,13,removed: harmonic,5x fragment 17: frequency ratio 5.02 over 78 ms of overlap,False
+T08_1_sel_053,clean,14,removed: harmonic,5x fragment 17: frequency ratio 5.03 over 58 ms of overlap,False
+T08_1_sel_053,clean,15,removed: harmonic,4x fragment 17: frequency ratio 3.91 over 60 ms of overlap,False
+T08_1_sel_053,clean,16,removed: harmonic,4x fragment 17: frequency ratio 3.94 over 60 ms of overlap,False
+T08_1_sel_053,clean,18,removed: harmonic,2x fragment 17: frequency ratio 2.02 over 76 ms of overlap,False
+T08_1_sel_053,clean,19,removed: harmonic,2x fragment 17: frequency ratio 2.01 over 158 ms of overlap,False
+T08_1_sel_053,clean,20,removed: harmonic,2x fragment 17: frequency ratio 2.01 over 50 ms of overlap,False
+T08_1_sel_053,clean,21,removed: harmonic,2x fragment 17: frequency ratio 1.99 over 136 ms of overlap,False
+T08_1_sel_056,clean,0,removed: harmonic,4x fragment 5: frequency ratio 4.04 over 54 ms of overlap,False
+T08_1_sel_056,clean,1,removed: harmonic,2x fragment 5: frequency ratio 1.99 over 76 ms of overlap,False
+T08_1_sel_056,clean,2,removed: harmonic,2x fragment 6: frequency ratio 2.00 over 90 ms of overlap,False
+T08_1_sel_056,clean,3,removed: harmonic,2x fragment 5: frequency ratio 1.99 over 56 ms of overlap,False
+T08_1_sel_056,clean,4,removed: harmonic,3x fragment 6: frequency ratio 3.01 over 134 ms of overlap,False
+T08_1_sel_056,clean,7,removed: harmonic,2x fragment 11: frequency ratio 2.02 over 80 ms of overlap,False
+T08_1_sel_056,clean,8,removed: harmonic,2x fragment 11: frequency ratio 2.01 over 108 ms of overlap,False
+T08_1_sel_056,clean,12,removed: harmonic,"3x fragment 21: frequency ratio 3.02 over 72 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_056,clean,13,removed: harmonic,"3x fragment 21: frequency ratio 2.94 over 74 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_056,clean,14,removed: harmonic,2x fragment 9: frequency ratio 2.00 over 122 ms of overlap,False
+T08_1_sel_056,clean,15,removed: harmonic,2x fragment 10: frequency ratio 2.06 over 26 ms of overlap,False
+T08_1_sel_056,clean,16,removed: harmonic,2x fragment 10: frequency ratio 2.01 over 112 ms of overlap,False
+T08_1_sel_056,clean,17,removed: harmonic,2x fragment 9: frequency ratio 1.97 over 34 ms of overlap,False
+T08_1_sel_056,clean,18,removed: harmonic,2x fragment 9: frequency ratio 1.95 over 56 ms of overlap,False
+T08_1_sel_056,clean,19,removed: harmonic,2x fragment 11: frequency ratio 2.04 over 92 ms of overlap,False
+T08_1_sel_063,clean,1,removed: harmonic,2x fragment 0: frequency ratio 2.00 over 76 ms of overlap,False
+T08_1_sel_063,clean,2,removed: harmonic,3x fragment 0: frequency ratio 3.01 over 88 ms of overlap,False
+T08_1_sel_063,clean,3,removed: harmonic,3x fragment 8: frequency ratio 3.02 over 98 ms of overlap,False
+T08_1_sel_063,clean,4,removed: harmonic,3x fragment 8: frequency ratio 2.98 over 64 ms of overlap,False
+T08_1_sel_063,clean,5,removed: harmonic,3x fragment 8: frequency ratio 2.99 over 170 ms of overlap,False
+T08_1_sel_063,clean,6,removed: harmonic,3x fragment 8: frequency ratio 2.97 over 98 ms of overlap,False
+T08_1_sel_063,clean,7,removed: harmonic,3x fragment 8: frequency ratio 2.98 over 60 ms of overlap,False
+T08_1_sel_063,clean,12,removed: harmonic,2x fragment 10: frequency ratio 2.02 over 166 ms of overlap,False
+T08_1_sel_063,clean,13,removed: harmonic,2x fragment 10: frequency ratio 2.06 over 56 ms of overlap,False
+T08_1_sel_063,clean,14,removed: harmonic,2x fragment 10: frequency ratio 2.03 over 72 ms of overlap,False
+T08_1_sel_063,clean,15,removed: harmonic,3x fragment 17: frequency ratio 2.96 over 54 ms of overlap,False
+T08_1_sel_063,clean,16,removed: harmonic,3x fragment 17: frequency ratio 2.92 over 82 ms of overlap,False
+T08_1_sel_063,clean,19,removed: harmonic,2x fragment 17: frequency ratio 2.05 over 54 ms of overlap,False
+T08_1_sel_063,clean,20,removed: harmonic,2x fragment 17: frequency ratio 1.98 over 66 ms of overlap,False
+T08_1_sel_063,clean,21,removed: harmonic,2x fragment 18: frequency ratio 2.00 over 140 ms of overlap,False
+T08_1_sel_063,clean,22,removed: harmonic,2x fragment 18: frequency ratio 1.99 over 54 ms of overlap,False
+T08_1_sel_063,clean,23,removed: harmonic,2x fragment 17: frequency ratio 1.94 over 28 ms of overlap,False
+T08_1_sel_063,clean,24,removed: harmonic,2x fragment 17: frequency ratio 2.02 over 72 ms of overlap,False
+T08_1_sel_063,clean,25,removed: harmonic,2x fragment 17: frequency ratio 1.98 over 42 ms of overlap,False
+T08_1_sel_063,clean,27,removed: harmonic,3x fragment 26: frequency ratio 2.93 over 108 ms of overlap,False
+T08_1_sel_063,clean,28,removed: harmonic,2x fragment 26: frequency ratio 2.02 over 108 ms of overlap,False
+T08_1_sel_065,clean,0,removed: harmonic,3x fragment 6: frequency ratio 3.02 over 84 ms of overlap,False
+T08_1_sel_065,clean,1,removed: harmonic,3x fragment 6: frequency ratio 3.02 over 126 ms of overlap,False
+T08_1_sel_065,clean,2,removed: harmonic,2x fragment 6: frequency ratio 2.02 over 114 ms of overlap,False
+T08_1_sel_065,clean,3,removed: harmonic,2x fragment 6: frequency ratio 2.01 over 108 ms of overlap,False
+T08_1_sel_065,clean,4,removed: harmonic,2x fragment 6: frequency ratio 2.01 over 148 ms of overlap,False
+T08_1_sel_065,clean,5,removed: harmonic,2x fragment 6: frequency ratio 1.99 over 54 ms of overlap,False
+T08_1_sel_065,clean,11,removed: harmonic,2x fragment 9: frequency ratio 2.02 over 66 ms of overlap,False
+T08_1_sel_065,clean,12,removed: harmonic,2x fragment 9: frequency ratio 1.94 over 46 ms of overlap,False
+T08_1_sel_065,clean,13,removed: harmonic,2x fragment 10: frequency ratio 2.00 over 64 ms of overlap,False
+T08_1_sel_065,clean,14,removed: harmonic,2x fragment 9: frequency ratio 2.01 over 92 ms of overlap,False
+T08_1_sel_065,clean,15,removed: harmonic,3x fragment 22: frequency ratio 2.94 over 42 ms of overlap,False
+T08_1_sel_065,clean,16,removed: harmonic,3x fragment 22: frequency ratio 2.99 over 134 ms of overlap,False
+T08_1_sel_065,clean,17,removed: harmonic,2x fragment 22: frequency ratio 1.96 over 70 ms of overlap,False
+T08_1_sel_065,clean,18,removed: harmonic,2x fragment 22: frequency ratio 1.96 over 62 ms of overlap,False
+T08_1_sel_065,clean,19,removed: harmonic,2x fragment 22: frequency ratio 2.00 over 148 ms of overlap,False
+T08_1_sel_065,clean,20,removed: harmonic,2x fragment 22: frequency ratio 1.97 over 68 ms of overlap,False
+T08_1_sel_065,clean,21,removed: harmonic,2x fragment 22: frequency ratio 1.98 over 90 ms of overlap,False
+T08_1_sel_065,clean,26,removed: tone,"112 ms within 875 Hz, at 19750 Hz",False
+T08_1_sel_065,clean,27,removed: harmonic,2x fragment 23: frequency ratio 2.02 over 144 ms of overlap,False
+T08_1_sel_065,clean,28,removed: harmonic,2x fragment 23: frequency ratio 2.00 over 70 ms of overlap,False
+T08_1_sel_065,clean,29,removed: harmonic,2x fragment 23: frequency ratio 2.04 over 84 ms of overlap,False
+T08_1_sel_065,clean,30,removed: harmonic,3x fragment 24: frequency ratio 3.01 over 102 ms of overlap,False
+T08_1_sel_065,clean,31,removed: harmonic,3x fragment 24: frequency ratio 2.99 over 66 ms of overlap,False
+T08_1_sel_065,clean,32,removed: harmonic,3x fragment 33: frequency ratio 3.01 over 130 ms of overlap,False
+T08_1_sel_065,clean,35,removed: harmonic,2x fragment 33: frequency ratio 2.00 over 150 ms of overlap,False
+T08_1_sel_065,clean,36,removed: harmonic,2x fragment 33: frequency ratio 2.01 over 108 ms of overlap,False
+T08_1_sel_065,clean,37,removed: harmonic,2x fragment 33: frequency ratio 2.00 over 70 ms of overlap,False
+T08_1_sel_065,clean,38,removed: harmonic,2x fragment 33: frequency ratio 2.00 over 222 ms of overlap,False
+T08_1_sel_065,clean,41,removed: tone,"378 ms within 250 Hz, at 27625 Hz",False
+T08_1_sel_065,clean,39,removed: tone band,"flat piece at 19875 Hz, within 300 Hz of the tone at 19875 Hz",True
+T08_1_sel_068,clean,5,removed: harmonic,2x fragment 2: frequency ratio 2.00 over 164 ms of overlap,False
+T08_1_sel_068,clean,6,removed: harmonic,3x fragment 2: frequency ratio 2.77 over 138 ms of overlap,False
+T08_1_sel_068,clean,7,removed: harmonic,2x fragment 3: frequency ratio 2.01 over 66 ms of overlap,False
+T08_1_sel_068,clean,8,removed: harmonic,2x fragment 2: frequency ratio 1.92 over 54 ms of overlap,False
+T08_1_sel_068,clean,9,removed: harmonic,2x fragment 2: frequency ratio 1.90 over 40 ms of overlap,False
+T08_1_sel_068,clean,10,removed: harmonic,3x fragment 3: frequency ratio 3.01 over 90 ms of overlap,False
+T08_1_sel_068,clean,11,removed: harmonic,3x fragment 13: frequency ratio 2.98 over 66 ms of overlap,False
+T08_1_sel_068,clean,12,removed: harmonic,3x fragment 13: frequency ratio 3.01 over 96 ms of overlap,False
+T08_1_sel_068,clean,14,removed: harmonic,2x fragment 13: frequency ratio 2.00 over 142 ms of overlap,False
+T08_1_sel_068,clean,15,removed: harmonic,2x fragment 13: frequency ratio 2.01 over 164 ms of overlap,False
+T08_1_sel_068,clean,16,removed: harmonic,2x fragment 13: frequency ratio 1.99 over 60 ms of overlap,False
+T08_1_sel_068,clean,17,removed: tone,"330 ms within 125 Hz, at 27750 Hz",False
+T08_1_sel_068,clean,20,removed: tone,"246 ms within 250 Hz, at 27625 Hz",False
+T08_1_sel_068,clean,21,removed: lone harmonic,"no lower fragment, but a fundamental at 1/2 of its frequency at 74% of its moments; flat, so blocked as a tone",True
+T08_1_sel_068,clean,23,removed: tone,"196 ms within 250 Hz, at 15875 Hz",False
+T08_1_sel_068,clean,25,removed: harmonic,2x fragment 24: frequency ratio 2.00 over 126 ms of overlap,False
+T08_1_sel_068,clean,26,removed: harmonic,2x fragment 24: frequency ratio 2.01 over 88 ms of overlap,False
+T08_1_sel_068,clean,27,removed: harmonic,2x fragment 24: frequency ratio 2.00 over 86 ms of overlap,False
+T08_1_sel_068,clean,28,removed: harmonic,3x fragment 24: frequency ratio 3.00 over 62 ms of overlap,False
+T08_1_sel_068,clean,29,removed: harmonic,3x fragment 24: frequency ratio 3.01 over 120 ms of overlap,False
+T08_1_sel_068,clean,0,removed: tone band,"flat piece at 19750 Hz, within 300 Hz of the tone at 19875 Hz",True
+T08_1_sel_074,clean,1,removed: harmonic,3x fragment 9: frequency ratio 3.00 over 124 ms of overlap,False
+T08_1_sel_074,clean,2,removed: harmonic,3x fragment 9: frequency ratio 3.01 over 78 ms of overlap,False
+T08_1_sel_074,clean,3,removed: harmonic,"2x fragment 9: frequency ratio 2.04 over 26 ms of overlap; flat, so blocked as a tone",True
+T08_1_sel_074,clean,4,removed: harmonic,2x fragment 8: frequency ratio 2.02 over 84 ms of overlap,False
+T08_1_sel_074,clean,5,removed: harmonic,2x fragment 8: frequency ratio 2.05 over 20 ms of overlap,False
+T08_1_sel_074,clean,6,removed: harmonic,2x fragment 8: frequency ratio 2.01 over 58 ms of overlap,False
+T08_1_sel_074,clean,7,removed: harmonic,2x fragment 8: frequency ratio 1.97 over 60 ms of overlap,False
+T08_1_sel_074,clean,10,removed: harmonic,3x fragment 15: frequency ratio 3.00 over 68 ms of overlap,False
+T08_1_sel_074,clean,11,removed: harmonic,2x fragment 13: frequency ratio 2.00 over 102 ms of overlap,False
+T08_1_sel_074,clean,12,removed: harmonic,3x fragment 15: frequency ratio 3.01 over 102 ms of overlap,False
+T08_1_sel_074,clean,13,removed: harmonic,2x fragment 15: frequency ratio 2.02 over 158 ms of overlap,False
+T08_1_sel_074,clean,14,removed: harmonic,2x fragment 15: frequency ratio 2.00 over 212 ms of overlap,False
+T08_1_sel_074,clean,16,removed: harmonic,4x fragment 17: frequency ratio 4.00 over 58 ms of overlap,False
+T08_1_sel_074,clean,18,removed: harmonic,2x fragment 17: frequency ratio 1.98 over 140 ms of overlap,False
+T08_1_sel_074,clean,19,removed: harmonic,2x fragment 17: frequency ratio 1.96 over 68 ms of overlap,False
+T08_1_sel_082,clean,0,removed: harmonic,4x fragment 1: frequency ratio 3.99 over 78 ms of overlap,False
+T08_1_sel_082,clean,2,removed: harmonic,2x fragment 1: frequency ratio 2.02 over 132 ms of overlap,False
+T08_1_sel_082,clean,3,removed: harmonic,2x fragment 1: frequency ratio 2.01 over 200 ms of overlap,False
+T08_1_sel_082,clean,4,removed: harmonic,3x fragment 1: frequency ratio 3.02 over 92 ms of overlap,False
+T08_1_sel_082,clean,5,removed: harmonic,3x fragment 1: frequency ratio 3.01 over 112 ms of overlap,False
+T08_1_sel_082,clean,6,removed: harmonic,3x fragment 1: frequency ratio 2.97 over 48 ms of overlap,False
+T08_1_sel_082,clean,7,removed: harmonic,3x fragment 1: frequency ratio 2.99 over 126 ms of overlap,False
+T08_1_sel_082,clean,8,removed: harmonic,3x fragment 23: frequency ratio 3.00 over 74 ms of overlap,False
+T08_1_sel_082,clean,9,removed: harmonic,3x fragment 23: frequency ratio 2.99 over 94 ms of overlap,False
+T08_1_sel_082,clean,10,removed: harmonic,3x fragment 23: frequency ratio 3.02 over 166 ms of overlap,False
+T08_1_sel_082,clean,11,removed: harmonic,3x fragment 23: frequency ratio 2.99 over 108 ms of overlap,False
+T08_1_sel_082,clean,12,removed: harmonic,2x fragment 23: frequency ratio 2.02 over 86 ms of overlap,False
+T08_1_sel_082,clean,13,removed: harmonic,2x fragment 23: frequency ratio 2.01 over 168 ms of overlap,False
+T08_1_sel_082,clean,14,removed: harmonic,2x fragment 23: frequency ratio 1.99 over 166 ms of overlap,False
+T08_1_sel_082,clean,15,removed: harmonic,2x fragment 23: frequency ratio 2.01 over 54 ms of overlap,False
+T08_1_sel_082,clean,16,removed: tone,"202 ms within 250 Hz, at 19625 Hz",False
+T08_1_sel_082,clean,17,removed: tone,"182 ms within 875 Hz, at 41375 Hz",False
+T08_1_sel_082,clean,19,removed: lone harmonic,"no lower fragment, but a fundamental at 1/2 of its frequency at 59% of its moments; flat, so blocked as a tone",True
+T08_1_sel_082,clean,20,removed: harmonic,3x fragment 23: frequency ratio 3.01 over 98 ms of overlap,False
+T08_1_sel_082,clean,21,removed: tone,"264 ms within 625 Hz, at 40875 Hz",False
+T08_1_sel_082,clean,22,removed: harmonic,3x fragment 23: frequency ratio 2.98 over 96 ms of overlap,False
+T08_1_sel_082,clean,24,removed: tone,"660 ms within 625 Hz, at 29125 Hz",False
+T08_1_sel_082,clean,25,removed: tone,"238 ms within 125 Hz, at 9125 Hz",False
